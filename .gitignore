@@ -6,3 +6,7 @@ venv/
 *.egg-info/
 dist/
 build/
+
+# Interne Datenzonen — niemals committen (privates Repo agrigen-data-internal)
+data/internal/
+data/eurisco-echtdaten/

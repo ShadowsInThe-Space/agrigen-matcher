@@ -11,6 +11,14 @@ KI-gestützte Sortenempfehlung durch RBF-Kernel-Projektion in den Reproducing Ke
 
 ## Status: PoC (Proof of Concept) — funktionierend
 
+## Datenpipeline & Echtdaten (intern)
+
+Die Parsing-Pipeline (BSA-Rohdaten → harmonisierte Trait-Matrizen) und der Generator
+der Demo-Daten werden intern in einem privaten Repo verwaltet — bewusste Open-Core-Grenze:
+Kernel, Selbsttest mit gepinnten Deckelwerten, die amtlichen BSA-2026-JSONs und die fertigen
+Demo-Daten sind öffentlich, die Erzeugungs-Pipeline nicht.
+Echtdaten-Zusammenarbeit (EURISCO u. a.): hallo@adaptive-ai-solutions.de
+
 ## Schnellstart
 
 ### TypeScript-MVP (primärer Einstieg)
