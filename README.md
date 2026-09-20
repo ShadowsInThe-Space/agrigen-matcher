@@ -4,6 +4,11 @@
 
 KI-gestützte Sortenempfehlung durch RBF-Kernel-Projektion in den Reproducing Kernel Hilbert Space (RKHS) — 12 quantitative Nutzpflanzen-Traits auf EURISCO-Musterdaten.
 
+> **ℹ️ Namensänderung / Name change (Sept. 2026):** „AgriGen Matcher" firmiert jetzt als **Terravect** —
+> neue Homepage: **<https://terravect.adaptive-ai-solutions.de>** (Ein Produkt von Adaptive AI Solutions).
+> Der Repository-Name bleibt aus Kontinuität zur KI-Biennale-2026-Einreichung unverändert.
+> *English: AgriGen Matcher is now branded **Terravect** — same code, same license (AGPL-3.0-or-later + dual licensing).*
+
 ## Status: PoC (Proof of Concept) — funktionierend
 
 ## Schnellstart
